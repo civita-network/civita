@@ -114,6 +114,10 @@ Original project and governance documentation in this repository is licensed und
 
 See the [CIVITA licensing policy](LICENSING.md), [authors and attribution](AUTHORS.md), and [contribution guidelines](CONTRIBUTING.md).
 
+## Website policies
+
+The [Terms of Use](TERMS_OF_USE.md) and [Privacy Policy](PRIVACY_POLICY.md) describe the website and current development activities. Their effective dates are recorded in the policy documents.
+
 ---
 
 **CIVITA | From Model Development to Predictive Engineering**
