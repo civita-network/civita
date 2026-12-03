@@ -1,27 +1,62 @@
 # CIVITA Privacy Policy
 
-**Effective date:** Pending approval
+**Effective date:** [Date of publication]
 
-The CIVITA website and public scientific resources are available without registration. Restricted development features use accounts provisioned manually for authorized collaborators. Public self-registration is closed.
+## About this policy
 
-## Site access and accounts
+This policy describes how CIVITA processes personal information in connection with its website, restricted development access, and project correspondence.
 
-Vercel hosts the website. Requests to the site may generate technical access or error logs containing IP addresses, request times, paths, and browser or device information. The CIVITA Browser in Explore also requests public scientific resources from GitHub. GitHub processes requests made to its services, including when you open or contribute to a public repository, under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Public scientific resources are accessible without registration. Public self-registration is currently disabled.
 
-When account access is enabled, Supabase Auth manages the account email address, password hash, private account UUID, verification status, sessions, and security metadata. Authentication does not ask for a name, username, affiliation, country, or ORCID iD. Account email is used for verification and recovery. The website uses authentication and session information to control access, and uses pseudonymous rate-limit counters in Supabase-hosted PostgreSQL to protect account endpoints from abuse.
+## Information processed
 
-The website's account flow uses browser cookies to maintain sessions and complete verification or recovery. Session cookies are `HttpOnly`, `SameSite=Lax`, and `Secure` in production. Public pages do not require an authentication cookie.
+Website access may generate technical information, including IP addresses, browser information, request times, and operational and security logs.
 
-## Contributions
+Restricted development access uses a manually provisioned account shared among authorized collaborators. Authentication requires an email address and password and does not establish the identity of individual collaborators.
 
-Where geometry intake is enabled for authorized collaborators, a contributor may provide a name and contact email for attribution or correspondence. The workflow uses a private GitHub repository for candidate files and an associated private review issue for optional contact details. It uses Upstash for rate limiting with a pseudonymous key derived from the client IP address. Accepted resources use their own scientific identifiers. CIVITA keeps authentication IDs out of permanent scientific resources and keeps any necessary account-to-contribution association separately so it can be removed. A shared development account identifies access to the workflow, and individual attribution is handled separately.
+Supabase Auth manages the password hash, private account identifier, email-verification status, sessions, and essential authentication and security metadata.
 
-## Retention and requests
+CIVITA does not maintain researcher profiles or collect names, institutional affiliations, countries, or researcher identifiers for authentication purposes.
 
-CIVITA keeps account data for authorized access and retains security data as needed to diagnose problems, apply usage limits, and protect the site. Deleting an individual account through account settings removes the Supabase Auth user and its associated credentials and sessions from the active account system. The maintainer manages shared accounts. Account deletion and requests about provider logs, contribution records, or public GitHub attribution are handled separately.
+For abuse prevention, CIVITA maintains pseudonymous rate-limiting records containing keyed identifiers, request counters, and time windows.
 
-Depending on applicable law, you may be able to request access, correction, or deletion of your personal information, or exercise other privacy rights.
+Correspondence sent to CIVITA may contain contact information and other information voluntarily provided by the sender.
 
-**Operator and data controller:** [Confirm before publication]
+## Use of information
 
-**Privacy requests:** [Confirm a monitored contact before publication]
+Personal information is processed as necessary to operate and secure the website, manage restricted development access, and respond to correspondence.
+
+## Service providers
+
+CIVITA uses the following external service providers:
+
+- Vercel for website hosting.
+- Supabase for authentication, database infrastructure, and account-related emails.
+- GitHub for scientific resources and collaborative development.
+- Cloudflare and Google email services for project correspondence.
+
+These providers may process information necessary to deliver their respective services. Personal information may be processed in the United States and other locations used by these providers.
+
+Interactions directly with external platforms are subject to their applicable privacy policies.
+
+## Cookies
+
+CIVITA uses cookies and related technologies necessary for authentication, session management, security, and website operation.
+
+## Retention and deletion
+
+Authentication information is retained while the development account is required. Deleting the account removes its active authentication record and revokes associated sessions, subject to applicable session expiration mechanisms.
+
+Operational logs, rate-limiting records, correspondence, security records, and provider backups may be retained for justified operational, security, or legal purposes.
+
+Scientific resources and their attribution are maintained independently of the authentication account and may remain publicly available following account deletion.
+
+## Privacy requests
+
+Individuals may request access to, correction of, or deletion of personal information and exercise other rights available under applicable law.
+
+For privacy-related questions or requests, contact [contact@civita.network](mailto:contact@civita.network).
+
+## Changes to this policy
+
+This Privacy Policy may be updated as CIVITA's scientific infrastructure and operational activities develop.
