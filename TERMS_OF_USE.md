@@ -1,6 +1,6 @@
 # CIVITA Terms of Use
 
-**Effective date:** [Date of publication]
+**Effective date:** 2026-12-02
 
 ## About CIVITA
 
