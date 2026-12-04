@@ -1,6 +1,6 @@
 # CIVITA Terms of Use
 
-**Effective date:** 2026-12-02
+**Effective date:** [Date of publication]
 
 ## About CIVITA
 
@@ -10,21 +10,29 @@ The public website provides information and access to scientific and technical r
 
 ## Access and acceptable use
 
-You may browse the website and public resources without an account. Use and reuse of those resources follow their applicable licenses and notices. The [CIVITA Licensing Policy](LICENSING.md) explains how to identify the applicable terms, including terms that permit commercial reuse.
+You may browse the website and public resources without an account.
 
-Restricted development features are available only to authorized collaborators using manually provisioned accounts. Keep credentials secure, use development access only as authorized, and report suspected misuse to the maintainer who provided access. Development credentials may be shared only with the explicit authorization of the maintainer.
+Use and reuse of CIVITA resources follow their applicable licenses and notices. The [CIVITA Licensing Policy](LICENSING.md) explains how to identify the applicable terms, including terms that permit commercial reuse.
 
 Do not access systems or data without authorization, bypass security or usage limits, disrupt the website or development workflows, impersonate others, or submit unlawful, misleading, or unauthorized material. CIVITA may restrict access to protect the initiative, its resources, or its users from misuse.
 
 ## Contributions
 
-You may propose a contribution by opening a GitHub pull request or, where available, using an authorized CIVITA website interface. You must have authority to submit the material for review and authorize public distribution under the applicable license if accepted.
+Contributions may be proposed through public GitHub pull requests in accordance with the applicable repository instructions.
 
-Contributions undergo scientific and technical review and require maintainer approval before incorporation into the appropriate public GitHub repository. See the [Contribution Guidelines](CONTRIBUTING.md) and [CIVITA Licensing Policy](LICENSING.md).
+Contributors must have the authority to publicly disclose the submitted material and authorize its distribution under the applicable licensing terms.
+
+Contributions undergo scientific and technical review and require maintainer approval before incorporation into the appropriate authoritative CIVITA repository.
+
+Automated validation does not constitute scientific approval. Submission does not guarantee acceptance, endorsement, or continued hosting. CIVITA may request revisions, reject contributions, or correct, update, or withdraw accepted material, subject to applicable licenses and commitments.
+
+See the [Contribution Guidelines](CONTRIBUTING.md) and [CIVITA Licensing Policy](LICENSING.md).
 
 ## External services
 
 CIVITA provides access to resources and services operated by third parties, including GitHub. Use of these external services is subject to their applicable terms and policies.
+
+Participation in GitHub contribution workflows may require a GitHub account.
 
 ## Scientific use and liability
 

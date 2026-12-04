@@ -1,39 +1,46 @@
 # CIVITA Privacy Policy
 
-**Effective date:** 2026-12-02
+**Effective date:** [Date of publication]
 
 ## About this policy
 
-This policy describes how CIVITA processes personal information in connection with its website, restricted development access, and project correspondence.
+This policy describes how CIVITA processes personal information in connection with its website, scientific development activities, GitHub contributions, and project correspondence.
 
-Public scientific resources are accessible without registration. Public self-registration is currently disabled.
+Public scientific resources are accessible without registration. Website authentication and website-based contribution submission functionality are currently suspended.
 
 ## Information processed
 
 Website access may generate technical information, including IP addresses, browser information, request times, and operational and security logs.
 
-Restricted development access uses a manually provisioned account shared among authorized collaborators. Authentication requires an email address and password and does not establish the identity of individual collaborators.
+Participation in CIVITA activities through GitHub may involve contributor names, usernames, commit information, contribution histories, submitted materials, and associated discussions.
 
-Supabase Auth manages the password hash, private account identifier, email-verification status, sessions, and essential authentication and security metadata.
-
-CIVITA does not maintain researcher profiles or collect names, institutional affiliations, countries, or researcher identifiers for authentication purposes.
-
-For abuse prevention, CIVITA maintains pseudonymous rate-limiting records containing keyed identifiers, request counters, and time windows.
+CIVITA may publish the names, institutional affiliations, and countries of Working Group members and maintain scientific and technical attribution information associated with contributions.
 
 Correspondence sent to CIVITA may contain contact information and other information voluntarily provided by the sender.
 
+## GitHub contributions
+
+Scientific and technical contributions are proposed through public GitHub pull requests.
+
+Submitted materials, contributor information, and associated review discussions may be publicly accessible before scientific approval.
+
+Contributors should review their submissions and avoid including confidential information, unnecessary personal information, or material they are not authorized to disclose.
+
+GitHub operates as a separate service under its own terms and privacy policies.
+
 ## Use of information
 
-Personal information is processed as necessary to operate and secure the website, manage restricted development access, and respond to correspondence.
+Personal information is processed as necessary to operate and secure the website, coordinate scientific activities, review contributions, maintain scientific provenance and attribution, and respond to correspondence.
 
 ## Service providers
 
 CIVITA uses the following external service providers:
 
 - Vercel for website hosting.
-- Supabase for authentication, database infrastructure, and account-related emails.
 - GitHub for scientific resources and collaborative development.
 - Cloudflare and Google email services for project correspondence.
+
+Supabase and Upstash infrastructure developed for website authentication and contribution submission is retained for possible future use.
 
 These providers may process information necessary to deliver their respective services. Personal information may be processed in the United States and other locations used by these providers.
 
@@ -41,15 +48,17 @@ Interactions directly with external platforms are subject to their applicable pr
 
 ## Cookies
 
-CIVITA uses cookies and related technologies necessary for authentication, session management, security, and website operation.
+CIVITA may use cookies and related technologies necessary for website operation and security.
+
+Interactions with external platforms are subject to their respective policies concerning cookies and related technologies.
 
 ## Retention and deletion
 
-Authentication information is retained while the development account is required. Deleting the account removes its active authentication record and revokes associated sessions, subject to applicable session expiration mechanisms.
+Historical authentication and development records, operational logs, rate-limiting records, correspondence, security records, and provider backups may be retained for justified operational, security, or legal purposes.
 
-Operational logs, rate-limiting records, correspondence, security records, and provider backups may be retained for justified operational, security, or legal purposes.
+Scientific resources, contributor attribution, and associated contribution histories may remain publicly available.
 
-Scientific resources and their attribution are maintained independently of the authentication account and may remain publicly available following account deletion.
+Information disclosed through public GitHub repositories may also be retained in repository histories, forks, or copies maintained by third parties.
 
 ## Privacy requests
 
